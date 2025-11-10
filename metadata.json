@@ -1,0 +1,5 @@
+{
+  "name": "AI Code Explainer",
+  "description": "An intelligent tool that uses the Gemini API to analyze and explain code snippets in various programming languages, helping developers understand complex code faster.",
+  "requestFramePermissions": []
+}
